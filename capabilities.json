@@ -1,0 +1,273 @@
+{
+    "dataRoles": [
+        {
+            "displayName": "Activity ID / Short Code",
+            "name": "c1",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Category",
+            "name": "c2",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Activity Name",
+            "name": "c3",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Activity Status ",
+            "name": "c4",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Start Date",
+            "name": "c5",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Finish Date",
+            "name": "c6",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Projected Start Date",
+            "name": "c7",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Projected Finish Date",
+            "name": "c8",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Owner",
+            "name": "c9",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Predecessors",
+            "name": "c10",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Successors",
+            "name": "c11",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Comments",
+            "name": "c12",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Total Float",
+            "name": "c13",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Trend",
+            "name": "c14",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Last Reported End Date",
+            "name": "c15",
+            "kind": "Grouping"
+        }
+    ],
+    "objects": {
+        "circle": {
+            "displayName": "Milestone Color",
+            "properties": {
+                "Segment1Color": {
+                    "displayName": "Segment 1 Color",
+                    "description": "The fill color of the Segment 1.",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "Segment2Color": {
+                    "displayName": "Segment 2 Color",
+                    "description": "The fill color of the Segment 2.",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "Segment3Color": {
+                    "displayName": "Segment 3 Color",
+                    "description": "The fill color of the Segment 3.",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "Segment4Color": {
+                    "displayName": "Segment 4 Color",
+                    "description": "The fill color of the Segment 4",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "Segment5Color": {
+                    "displayName": "Segment 5 Color",
+                    "description": "The fill color of the Segment 5",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "Segment6Color": {
+                    "displayName": "Segment 6 Color",
+                    "description": "The fill color of the Segment 6",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "textColor": {
+                    "displayName": "Text Color",
+                    "description": "Text Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "circleColor": {
+                    "displayName": "Background Color",
+                    "description": "The fill color of the circle.",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "dataViewMappings": [
+        {
+          "table": {
+            "rows": {
+              "select": [
+                {
+                  "for": {
+                    "in": "c1"
+                  }
+                },
+                {
+                  "for": {
+                    "in": "c2"
+                  }
+                },
+                {
+                  "for": {
+                    "in": "c3"
+                  }
+                },
+                {
+                  "for": {
+                    "in": "c4"
+                  }
+                },
+                {
+                  "for": {
+                    "in": "c5"
+                  }
+                },
+                {
+                  "for": {
+                    "in": "c6"
+                  }
+                },
+                {
+                  "for": {
+                    "in": "c7"
+                  }
+                },
+                {
+                  "for": {
+                    "in": "c8"
+                  }
+                },
+                {
+                  "for": {
+                    "in": "c9"
+                  }
+                },
+                {
+                  "for": {
+                    "in": "c10"
+                  }
+                },
+                {
+                  "for": {
+                    "in": "c11"
+                  }
+                },
+                {
+                  "for": {
+                    "in": "c12"
+                  }
+                },
+                {
+                  "for": {
+                    "in": "c13"
+                  }
+                },
+                {
+                  "for": {
+                    "in": "c14"
+                  }
+                },
+                {
+                  "for": {
+                    "in": "c15"
+                  }
+                }
+      
+              ]
+            }
+          }
+        }
+      ],
+    "privileges": [
+        {
+            "name": "WebAccess",
+            "essential": true,
+            "parameters": [
+                "https://*.virtualearth.net"
+            ]
+        },
+        {
+            "name": "ExportContent",
+            "essential": false
+        }
+    ]
+}
